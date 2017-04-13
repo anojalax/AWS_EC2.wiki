@@ -33,3 +33,7 @@ Create a js file
 Open 45.205.193.143:3000 in the webrowser
 Open mqtt.fx in Application folder
 Publish to /hello with mqtt.fx
+
+Create a Backup/Clone:
+
+ Under EC2 -> Click on Images -> AMI ->Give a name -> Generate
